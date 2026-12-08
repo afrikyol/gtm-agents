@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "workyol": {
+      "type": "http",
+      "url": "https://mcp.workyol.com/mcp"
+    }
+  }
+}

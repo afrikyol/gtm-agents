@@ -1,0 +1,10 @@
+{
+  "name": "gtm-outreach",
+  "version": "1.0.0",
+  "description": "Outreach agents: first e-mails, follow-ups, inbox replies, opted-in WhatsApp campaigns.",
+  "author": { "name": "Afrikyol, LLC", "url": "https://afrikyol.com" },
+  "homepage": "https://github.com/afrikyol/gtm-agents",
+  "repository": "https://github.com/afrikyol/gtm-agents",
+  "license": "MIT",
+  "keywords": ["gtm", "sales", "marketing", "leads", "workyol", "leadyol"]
+}

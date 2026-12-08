@@ -1,0 +1,10 @@
+{
+  "name": "gtm-analytics",
+  "version": "1.0.0",
+  "description": "Analytics agents: channel numbers and a weekly one-page report.",
+  "author": { "name": "Afrikyol, LLC", "url": "https://afrikyol.com" },
+  "homepage": "https://github.com/afrikyol/gtm-agents",
+  "repository": "https://github.com/afrikyol/gtm-agents",
+  "license": "MIT",
+  "keywords": ["gtm", "sales", "marketing", "leads", "workyol", "leadyol"]
+}

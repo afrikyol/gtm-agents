@@ -1,0 +1,10 @@
+{
+  "name": "gtm-core",
+  "version": "1.0.0",
+  "description": "Connection to Workyol + Leadyol, company context, consent and approval rules.",
+  "author": { "name": "Afrikyol, LLC", "url": "https://afrikyol.com" },
+  "homepage": "https://github.com/afrikyol/gtm-agents",
+  "repository": "https://github.com/afrikyol/gtm-agents",
+  "license": "MIT",
+  "keywords": ["gtm", "sales", "marketing", "leads", "workyol", "leadyol"]
+}

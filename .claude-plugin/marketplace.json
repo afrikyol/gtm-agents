@@ -1,0 +1,22 @@
+{
+  "name": "afrikyol-gtm",
+  "owner": { "name": "Afrikyol, LLC", "url": "https://afrikyol.com" },
+  "metadata": {
+    "description": "GTM agents for Claude Code that act, not only write: find real leads with Leadyol, post, reply and report with Workyol. You approve every send.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    { "name": "gtm-core", "source": "./plugins/gtm-core", "version": "1.0.0", "category": "marketing",
+      "description": "Start here. Connects Claude Code to Workyol + Leadyol (one address, licence-key sign-in), writes your company context, and holds the consent and approval rules every agent follows." },
+    { "name": "gtm-prospecting", "source": "./plugins/gtm-prospecting", "version": "1.0.0", "category": "sales",
+      "description": "ICP research, real business lists by category and city (1,800 categories, Overture + Foursquare 100M+ places), website contacts, e-mail cleaning, live check on Google Maps, press lists, fit scoring." },
+    { "name": "gtm-outreach", "source": "./plugins/gtm-outreach", "version": "1.0.0", "category": "sales",
+      "description": "Personal first e-mails and follow-ups as drafts, inbox replies on WhatsApp, Instagram and Messenger, WhatsApp campaigns to opted-in contacts only." },
+    { "name": "gtm-content", "source": "./plugins/gtm-content", "version": "1.0.0", "category": "marketing",
+      "description": "Plan and schedule posts for Instagram, Facebook, Threads, LinkedIn, YouTube and Google Business Profile, reply to comments and Google reviews." },
+    { "name": "gtm-analytics", "source": "./plugins/gtm-analytics", "version": "1.0.0", "category": "marketing",
+      "description": "Every channel's numbers against the period before, best and worst posts, and a one-page weekly report with three actions." },
+    { "name": "gtm-pipelines", "source": "./plugins/gtm-pipelines", "version": "1.0.0", "category": "marketing",
+      "description": "Multi-agent pipelines: local launch, press launch, weekly ops and new market. One command runs the whole chain and stops for your yes before anything goes out." }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "gtm-pipelines",
+  "version": "1.0.0",
+  "description": "Orchestrators that chain the GTM agents into repeatable workflows.",
+  "author": { "name": "Afrikyol, LLC", "url": "https://afrikyol.com" },
+  "homepage": "https://github.com/afrikyol/gtm-agents",
+  "repository": "https://github.com/afrikyol/gtm-agents",
+  "license": "MIT",
+  "keywords": ["gtm", "sales", "marketing", "leads", "workyol", "leadyol"]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "gtm-content",
+  "version": "1.0.0",
+  "description": "Content agents: plan, schedule and answer on Instagram, Facebook, Threads, LinkedIn, YouTube and Google.",
+  "author": { "name": "Afrikyol, LLC", "url": "https://afrikyol.com" },
+  "homepage": "https://github.com/afrikyol/gtm-agents",
+  "repository": "https://github.com/afrikyol/gtm-agents",
+  "license": "MIT",
+  "keywords": ["gtm", "sales", "marketing", "leads", "workyol", "leadyol"]
+}
