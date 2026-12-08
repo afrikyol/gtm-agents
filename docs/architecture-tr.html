@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><title>Elleri olan GTM ajanları</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#1C1A24;--muted:#5F5B6E;--line:#E2DDEB;--wy:#6B2FA0;--wy2:#1F4E9C;--ly:#0F7B6C;--or:#E8692C;--bg:#FBF9F5}
+body{width:1200px;height:1500px;background:var(--bg);font-family:"Segoe UI",Inter,system-ui,sans-serif;color:var(--ink);padding:56px 60px;position:relative;overflow:hidden}
+.kick{font:700 17px/1 "Segoe UI";letter-spacing:.18em;text-transform:uppercase;color:var(--or)}
+h1{font:800 66px/1.02 "Segoe UI";letter-spacing:-.02em;margin-top:14px}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--wy),var(--wy2));-webkit-background-clip:text;color:transparent}
+.sub{font-size:23px;color:var(--muted);margin-top:14px}
+.stats{display:flex;gap:12px;margin-top:24px}
+.stat{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:12px 18px;flex:1}
+.stat b{display:block;font:800 36px/1 "Segoe UI";color:var(--wy)}
+.stat span{font-size:16px;color:var(--muted);font-weight:600}
+.row{display:flex;gap:18px;margin-top:22px;align-items:stretch}
+.box{background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:18px 20px}
+.lab{font:700 13px/1 "Segoe UI";letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+code{font:600 15px/1.35 Consolas,monospace;background:#F3EFF8;color:var(--wy);border-radius:7px;padding:5px 8px;display:block;margin-top:6px}
+.loop{flex:1.25;background:linear-gradient(135deg,#2A1640,#1B2F5E);color:#fff;border:none}
+.loop .lab{color:#C9B8E6}
+.steps{display:flex;align-items:center;gap:6px;margin-top:6px;flex-wrap:wrap}
+.st{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:10px;padding:8px 10px;font-size:15.5px;font-weight:600}
+.st small{display:block;font-size:12.5px;color:#C9B8E6;font-weight:600}
+.st.yes{background:var(--or);border-color:var(--or)}
+.ar{color:#C9B8E6;font-weight:800}
+.plugins{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:22px}
+.pl{background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:14px 14px 12px}
+.pl h3{font:800 17px/1.1 "Segoe UI";margin-bottom:8px}
+.ag{font:600 13.5px/1.25 Consolas,monospace;color:#3b3650;padding:3px 0;display:flex;justify-content:space-between;gap:4px}
+.m{font:700 10.5px/1 "Segoe UI";border-radius:5px;padding:3px 5px;align-self:center}
+.s{background:#EDE4F7;color:var(--wy)} .h{background:#E3F2EF;color:var(--ly)}
+.pipes{margin-top:10px;border-top:1px dashed var(--line);padding-top:8px;font-size:12.5px;color:var(--muted);font-weight:600}
+.hands-t{margin-top:26px;display:flex;align-items:center;gap:14px}
+.hands-t h2{font:800 30px/1 "Segoe UI"}
+.hands-t p{font-size:18px;color:var(--muted)}
+.hands{display:flex;gap:18px;margin-top:14px}
+.hand{flex:1;border-radius:18px;padding:18px 20px;color:#fff}
+.hand.ly{background:linear-gradient(135deg,#0F7B6C,#0B5A64)}
+.hand.wy{background:linear-gradient(135deg,var(--wy),var(--wy2))}
+.hh{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.hh img{width:44px;height:44px;border-radius:11px;background:#fff}
+.hh b{font:800 24px/1 "Segoe UI"} .hh span{font-size:15px;opacity:.85;display:block;margin-top:4px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:5px 11px;font-size:14.5px;font-weight:600}
+.out{display:flex;gap:18px;margin-top:20px}
+.out .box{flex:1}
+.out p{font-size:16.5px;line-height:1.4}
+.foot{position:absolute;left:60px;right:60px;bottom:46px;display:flex;justify-content:space-between;align-items:center;font-size:17px;color:var(--muted)}
+.foot b{color:var(--ink)}
+.flow{margin-top:20px;background:#fff;border:1.5px dashed var(--or);border-radius:18px;padding:18px 20px}
+.fl{display:flex;align-items:center;gap:7px}
+.fl>span{color:var(--or);font-weight:800}
+.f{flex:1;background:#FFF4EC;border-radius:12px;padding:10px 10px;font-size:14.5px;font-weight:600;line-height:1.25;min-height:74px}
+.f b{display:block;color:var(--or);font-size:18px;margin-bottom:3px}
+.f.yes{background:var(--or);color:#fff}.f.yes b{color:#fff}
+.cmd{font:700 17px Consolas,monospace;background:var(--ink);color:#fff;border-radius:10px;padding:10px 14px}
+</style></head><body>
+<div class="kick">Ücretsiz · açık kaynak · Claude Code için</div>
+<h1>GTM ajanları, <em>elleriyle</em></h1>
+<div class="sub">Çoğu ajan kiti bir taslakta biter. Bunlar gerçek müşteri adayı bulur, paylaşır, yanıtlar ve raporlar. Onayınız olmadan hiçbir şey gitmez.</div>
+<div class="stats">
+  <div class="stat"><b>6</b><span>eklenti</span></div>
+  <div class="stat"><b>16</b><span>ajan</span></div>
+  <div class="stat"><b>7</b><span>beceri</span></div>
+  <div class="stat"><b>14</b><span>komut</span></div>
+  <div class="stat"><b>4</b><span>akış</span></div>
+</div>
+
+<div class="row">
+  <div class="box" style="flex:1">
+    <div class="lab">Girdi + bağlam</div>
+    <div style="font-size:16px;font-weight:600">Claude Code + CLAUDE.md dosyanız</div>
+    <div style="font-size:14.5px;color:var(--muted);margin-top:3px">teklif · ideal müşteri · pazarlar · üslup · kanıt</div>
+    <code>/gtm-pipelines:local-launch Kadıköy'deki fırınlar</code>
+  </div>
+  <div class="box loop">
+    <div class="lab">Yönetici döngüsü</div>
+    <div class="steps">
+      <div class="st">Planla<small>Sonnet</small></div><span class="ar">→</span>
+      <div class="st">Yap<small>Haiku</small></div><span class="ar">→</span>
+      <div class="st">Kontrol et<small>Sonnet</small></div><span class="ar">→</span>
+      <div class="st yes">Siz evet dersiniz<small style="color:#fff">sonra harekete geçer</small></div>
+    </div>
+    <div style="font-size:14px;color:#C9B8E6;margin-top:12px;font-weight:600">S = karar için Sonnet &nbsp;·&nbsp; H = hızlı, ucuz adımlar için Haiku</div>
+  </div>
+</div>
+
+<div class="plugins">
+  <div class="pl"><h3>Aday bulma</h3>
+    <div class="ag">icp-researcher<span class="m s">S</span></div>
+    <div class="ag">list-builder<span class="m h">H</span></div>
+    <div class="ag">contact-enricher<span class="m h">H</span></div>
+    <div class="ag">lead-qualifier<span class="m s">S</span></div>
+    <div class="ag">press-scout<span class="m h">H</span></div>
+  </div>
+  <div class="pl"><h3>İletişim</h3>
+    <div class="ag">outreach-writer<span class="m s">S</span></div>
+    <div class="ag">follow-up-writer<span class="m h">H</span></div>
+    <div class="ag">inbox-responder<span class="m s">S</span></div>
+    <div class="ag">whatsapp-campaigner<span class="m s">S</span></div>
+  </div>
+  <div class="pl"><h3>İçerik</h3>
+    <div class="ag">content-planner<span class="m s">S</span></div>
+    <div class="ag">post-scheduler<span class="m h">H</span></div>
+    <div class="ag">review-responder<span class="m s">S</span></div>
+    <div class="ag">gbp-manager<span class="m h">H</span></div>
+  </div>
+  <div class="pl"><h3>Analiz</h3>
+    <div class="ag">performance-analyst<span class="m s">S</span></div>
+    <div class="ag">report-writer<span class="m h">H</span></div>
+    <div class="pipes" style="border:none;padding-top:10px">+ core: kurulum, kontrol, güvenlik kuralları, şirket bağlamı</div>
+  </div>
+  <div class="pl" style="border-color:var(--or)"><h3>Akışlar</h3>
+    <div class="ag">gtm-orchestrator<span class="m s">S</span></div>
+    <div class="pipes">local-launch<br>press-launch<br>weekly-ops<br>new-market</div>
+  </div>
+</div>
+
+<div class="hands-t"><h2>Eller</h2><p>tek bağlayıcı, lisans anahtarınızla giriş</p></div>
+<div class="hands">
+  <div class="hand ly">
+    <div class="hh"><img src="ly.png" alt=""><div><b>Leadyol</b><span>kime satacağınızı bulur</span></div></div>
+    <div class="chips">
+      <span class="chip">1.800 kategori</span><span class="chip">Overture + Foursquare: 100 milyon+ mekân</span>
+      <span class="chip">web sitesi iletişim bilgileri</span><span class="chip">e-posta temizleyici</span>
+      <span class="chip">Google Haritalar'da canlı kontrol</span><span class="chip">Press finder</span><span class="chip">Excel'e aktarma</span>
+    </div>
+  </div>
+  <div class="hand wy">
+    <div class="hh"><img src="wy.png" alt=""><div><b>Workyol</b><span>paylaşır, yanıtlar ve raporlar</span></div></div>
+    <div class="chips">
+      <span class="chip">WhatsApp</span><span class="chip">Instagram</span><span class="chip">Messenger</span>
+      <span class="chip">YouTube: yükleme, zamanlama, açıklama, kapak görseli, oynatma listesi, ilk yorum</span>
+      <span class="chip">Threads</span><span class="chip">LinkedIn</span><span class="chip">Telegram</span>
+      <span class="chip">Google: butonlu gönderiler, etkinlikler, teklifler</span><span class="chip">Google yorumları</span>
+    </div>
+  </div>
+</div>
+
+<div class="out">
+  <div class="box"><div class="lab">Sonuç</div><p><b>Gerçek listeler, zamanlanmış paylaşımlar, gönderilmiş yanıtlar, haftalık rapor.</b> Sohbet penceresinde taslaklar değil.</p></div>
+  <div class="box"><div class="lab">Ayrıca</div><p>Web'de ve telefonunuzda Claude, ChatGPT veya Gemini. Zapier, Make, n8n ile Google Sheets, Gmail, CRM'iniz.</p></div>
+</div>
+
+<div class="flow">
+  <div class="lab">Tek komut, bütün zincir</div>
+  <div class="fl">
+    <div class="f"><b>1</b>Leadyol listeyi çıkarır</div><span>→</span>
+    <div class="f"><b>2</b>web sitesi iletişim + e-posta kontrolü</div><span>→</span>
+    <div class="f"><b>3</b>A/B/C puanı + gerçek bir giriş cümlesi</div><span>→</span>
+    <div class="f"><b>4</b>ilk e-postalar + 2 hatırlatma</div><span>→</span>
+    <div class="f"><b>5</b>7 günlük paylaşım + Google teklifi</div><span>→</span>
+    <div class="f yes"><b>✓</b>siz evet dersiniz, Workyol zamanlar</div>
+  </div>
+</div>
+<div class="foot"><span class="cmd">/plugin marketplace add afrikyol/gtm-agents</span><span><b>github.com/afrikyol/gtm-agents</b> · MIT</span></div>
+</body></html>

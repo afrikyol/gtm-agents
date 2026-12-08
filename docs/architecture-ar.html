@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>وكلاء GTM لديهم أيدٍ</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#1C1A24;--muted:#5F5B6E;--line:#E2DDEB;--wy:#6B2FA0;--wy2:#1F4E9C;--ly:#0F7B6C;--or:#E8692C;--bg:#FBF9F5}
+body{width:1200px;height:1500px;background:var(--bg);font-family:"Segoe UI",Inter,system-ui,sans-serif;color:var(--ink);padding:56px 60px;position:relative;overflow:hidden}
+.kick{font:700 17px/1 "Segoe UI";letter-spacing:.18em;text-transform:uppercase;color:var(--or)}
+h1{font:800 66px/1.02 "Segoe UI";letter-spacing:-.02em;margin-top:14px}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--wy),var(--wy2));-webkit-background-clip:text;color:transparent}
+.sub{font-size:23px;color:var(--muted);margin-top:14px}
+.stats{display:flex;gap:12px;margin-top:24px}
+.stat{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:12px 18px;flex:1}
+.stat b{display:block;font:800 36px/1 "Segoe UI";color:var(--wy)}
+.stat span{font-size:16px;color:var(--muted);font-weight:600}
+.row{display:flex;gap:18px;margin-top:22px;align-items:stretch}
+.box{background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:18px 20px}
+.lab{font:700 13px/1 "Segoe UI";letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+code{font:600 15px/1.35 Consolas,monospace;background:#F3EFF8;color:var(--wy);border-radius:7px;padding:5px 8px;display:block;margin-top:6px}
+.loop{flex:1.25;background:linear-gradient(135deg,#2A1640,#1B2F5E);color:#fff;border:none}
+.loop .lab{color:#C9B8E6}
+.steps{display:flex;align-items:center;gap:6px;margin-top:6px;flex-wrap:wrap}
+.st{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:10px;padding:8px 10px;font-size:15.5px;font-weight:600}
+.st small{display:block;font-size:12.5px;color:#C9B8E6;font-weight:600}
+.st.yes{background:var(--or);border-color:var(--or)}
+.ar{color:#C9B8E6;font-weight:800}
+.plugins{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:22px}
+.pl{background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:14px 14px 12px}
+.pl h3{font:800 17px/1.1 "Segoe UI";margin-bottom:8px}
+.ag{font:600 13.5px/1.25 Consolas,monospace;color:#3b3650;padding:3px 0;display:flex;justify-content:space-between;gap:4px}
+.m{font:700 10.5px/1 "Segoe UI";border-radius:5px;padding:3px 5px;align-self:center}
+.s{background:#EDE4F7;color:var(--wy)} .h{background:#E3F2EF;color:var(--ly)}
+.pipes{margin-top:10px;border-top:1px dashed var(--line);padding-top:8px;font-size:12.5px;color:var(--muted);font-weight:600}
+.hands-t{margin-top:26px;display:flex;align-items:center;gap:14px}
+.hands-t h2{font:800 30px/1 "Segoe UI"}
+.hands-t p{font-size:18px;color:var(--muted)}
+.hands{display:flex;gap:18px;margin-top:14px}
+.hand{flex:1;border-radius:18px;padding:18px 20px;color:#fff}
+.hand.ly{background:linear-gradient(135deg,#0F7B6C,#0B5A64)}
+.hand.wy{background:linear-gradient(135deg,var(--wy),var(--wy2))}
+.hh{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.hh img{width:44px;height:44px;border-radius:11px;background:#fff}
+.hh b{font:800 24px/1 "Segoe UI"} .hh span{font-size:15px;opacity:.85;display:block;margin-top:4px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:5px 11px;font-size:14.5px;font-weight:600}
+.out{display:flex;gap:18px;margin-top:20px}
+.out .box{flex:1}
+.out p{font-size:16.5px;line-height:1.4}
+.foot{position:absolute;left:60px;right:60px;bottom:46px;display:flex;justify-content:space-between;align-items:center;font-size:17px;color:var(--muted)}
+.foot b{color:var(--ink)}
+.flow{margin-top:20px;background:#fff;border:1.5px dashed var(--or);border-radius:18px;padding:18px 20px}
+.fl{display:flex;align-items:center;gap:7px}
+.fl>span{color:var(--or);font-weight:800}
+.f{flex:1;background:#FFF4EC;border-radius:12px;padding:10px 10px;font-size:14.5px;font-weight:600;line-height:1.25;min-height:74px}
+.f b{display:block;color:var(--or);font-size:18px;margin-bottom:3px}
+.f.yes{background:var(--or);color:#fff}.f.yes b{color:#fff}
+.cmd{font:700 17px Consolas,monospace;background:var(--ink);color:#fff;border-radius:10px;padding:10px 14px}
+*{letter-spacing:0!important}.kick,.lab{text-transform:none}code,.cmd,.ag{direction:ltr;unicode-bidi:isolate}code{text-align:left}</style></head><body>
+<div class="kick">مجاني · مفتوح المصدر · لـ Claude Code</div>
+<h1>وكلاء GTM <em>لديهم أيدٍ</em></h1>
+<div class="sub">معظم حزم الوكلاء تتوقف عند المسودة. هؤلاء يجدون عملاء حقيقيين، وينشرون، ويردّون، ويعدّون التقارير. لا يخرج شيء دون موافقتك.</div>
+<div class="stats">
+  <div class="stat"><b>6</b><span>إضافات</span></div>
+  <div class="stat"><b>16</b><span>وكيلًا</span></div>
+  <div class="stat"><b>7</b><span>مهارات</span></div>
+  <div class="stat"><b>14</b><span>أمرًا</span></div>
+  <div class="stat"><b>4</b><span>مسارات</span></div>
+</div>
+
+<div class="row">
+  <div class="box" style="flex:1">
+    <div class="lab">المدخلات + السياق</div>
+    <div style="font-size:16px;font-weight:600">Claude Code + ملف CLAUDE.md الخاص بك</div>
+    <div style="font-size:14.5px;color:var(--muted);margin-top:3px">العرض · العميل المثالي · الأسواق · الأسلوب · الإثباتات</div>
+    <code>/gtm-pipelines:local-launch bakeries in Tunis</code>
+  </div>
+  <div class="box loop">
+    <div class="lab">حلقة المنسّق</div>
+    <div class="steps">
+      <div class="st">يخطط<small>Sonnet</small></div><span class="ar">←</span>
+      <div class="st">ينفّذ<small>Haiku</small></div><span class="ar">←</span>
+      <div class="st">يراجع<small>Sonnet</small></div><span class="ar">←</span>
+      <div class="st yes">توافق أنت<small style="color:#fff">ثم يعمل</small></div>
+    </div>
+    <div style="font-size:14px;color:#C9B8E6;margin-top:12px;font-weight:600">S = Sonnet للتقدير &nbsp;·&nbsp; H = Haiku للخطوات السريعة والرخيصة</div>
+  </div>
+</div>
+
+<div class="plugins">
+  <div class="pl"><h3>البحث عن عملاء</h3>
+    <div class="ag">icp-researcher<span class="m s">S</span></div>
+    <div class="ag">list-builder<span class="m h">H</span></div>
+    <div class="ag">contact-enricher<span class="m h">H</span></div>
+    <div class="ag">lead-qualifier<span class="m s">S</span></div>
+    <div class="ag">press-scout<span class="m h">H</span></div>
+  </div>
+  <div class="pl"><h3>التواصل</h3>
+    <div class="ag">outreach-writer<span class="m s">S</span></div>
+    <div class="ag">follow-up-writer<span class="m h">H</span></div>
+    <div class="ag">inbox-responder<span class="m s">S</span></div>
+    <div class="ag">whatsapp-campaigner<span class="m s">S</span></div>
+  </div>
+  <div class="pl"><h3>المحتوى</h3>
+    <div class="ag">content-planner<span class="m s">S</span></div>
+    <div class="ag">post-scheduler<span class="m h">H</span></div>
+    <div class="ag">review-responder<span class="m s">S</span></div>
+    <div class="ag">gbp-manager<span class="m h">H</span></div>
+  </div>
+  <div class="pl"><h3>التحليلات</h3>
+    <div class="ag">performance-analyst<span class="m s">S</span></div>
+    <div class="ag">report-writer<span class="m h">H</span></div>
+    <div class="pipes" style="border:none;padding-top:10px">+ core: الإعداد، الفحص، قواعد الأمان، سياق الشركة</div>
+  </div>
+  <div class="pl" style="border-color:var(--or)"><h3>المسارات</h3>
+    <div class="ag">gtm-orchestrator<span class="m s">S</span></div>
+    <div class="pipes">local-launch<br>press-launch<br>weekly-ops<br>new-market</div>
+  </div>
+</div>
+
+<div class="hands-t"><h2>الأيدي</h2><p>موصل واحد، تدخل بمفتاح الترخيص</p></div>
+<div class="hands">
+  <div class="hand ly">
+    <div class="hh"><img src="ly.png" alt=""><div><b>Leadyol</b><span>يجد لمن تبيع</span></div></div>
+    <div class="chips">
+      <span class="chip">1800 فئة</span><span class="chip">Overture + Foursquare: أكثر من 100 مليون مكان</span>
+      <span class="chip">بيانات التواصل من المواقع</span><span class="chip">منظّف البريد الإلكتروني</span>
+      <span class="chip">تحقق مباشر على خرائط Google</span><span class="chip">Press finder</span><span class="chip">تصدير إلى Excel</span>
+    </div>
+  </div>
+  <div class="hand wy">
+    <div class="hh"><img src="wy.png" alt=""><div><b>Workyol</b><span>ينشر ويردّ ويعدّ التقارير</span></div></div>
+    <div class="chips">
+      <span class="chip">WhatsApp</span><span class="chip">Instagram</span><span class="chip">Messenger</span>
+      <span class="chip">YouTube: رفع، جدولة، وصف، صورة مصغّرة، قائمة تشغيل، أول تعليق</span>
+      <span class="chip">Threads</span><span class="chip">LinkedIn</span><span class="chip">Telegram</span>
+      <span class="chip">Google: منشورات، فعاليات، عروض بأزرار</span><span class="chip">تقييمات Google</span>
+    </div>
+  </div>
+</div>
+
+<div class="out">
+  <div class="box"><div class="lab">النتيجة</div><p><b>قوائم حقيقية، منشورات مجدولة، ردود مُرسلة، تقرير أسبوعي.</b> لا مسودات في نافذة محادثة.</p></div>
+  <div class="box"><div class="lab">ويعمل أيضًا من</div><p>Claude أو ChatGPT أو Gemini على الويب وعلى هاتفك. وGoogle Sheets وGmail ونظام CRM عبر Zapier وMake وn8n.</p></div>
+</div>
+
+<div class="flow">
+  <div class="lab">أمر واحد، والسلسلة كلها</div>
+  <div class="fl">
+    <div class="f"><b>1</b>Leadyol يبني القائمة</div><span>←</span>
+    <div class="f"><b>2</b>بيانات التواصل + فحص البريد</div><span>←</span>
+    <div class="f"><b>3</b>تقييم A/B/C + مدخل صادق لكل نشاط</div><span>←</span>
+    <div class="f"><b>4</b>أول رسائل + متابعتان</div><span>←</span>
+    <div class="f"><b>5</b>منشورات 7 أيام + عرض Google</div><span>←</span>
+    <div class="f yes"><b>✓</b>توافق أنت، فيجدولها Workyol</div>
+  </div>
+</div>
+<div class="foot"><span class="cmd">/plugin marketplace add afrikyol/gtm-agents</span><span><b>github.com/afrikyol/gtm-agents</b> · MIT</span></div>
+</body></html>
